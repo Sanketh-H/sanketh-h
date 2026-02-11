@@ -9,7 +9,8 @@
 - 🌱 Currently learning **Python Full Stack Development**  
 - 💼 Intern @ MindMatrix (Android App Development using Gen AI)  
 - 📊 Interested in **Data Science & Data Analytics**  
-- 🚀 Passionate about building real-world applications  
+- 🚀 Passionate about building real-world applications
+- 📞  contact me - sankethh66@gmail.com
 
 ---
 ## 🌐 Connect With Me
