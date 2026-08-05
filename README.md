@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Sanketh H</h1>
-<h3 align="center">Final Year Student | Python Full Stack Developer</h3>
+<h3 align="center">Computer Science Engineer | Python Developer | Data Science & Generative AI Enthusiast </h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Final Year Computer Science Engineering Student  
-- 🌱 Currently learning **Python Full Stack Development**  
+- 🎓 Computer Science Engineer 
+- 🌱 Currently learning **Data Science with Generative AI**  
 - 💼 Intern @ MindMatrix (Android App Development using Gen AI)  
-- 📊 Interested in **Data Science & Data Analytics**  
+- 📊 Interested in **Data Science & Artificial Intelligence**  
 - 🚀 Passionate about building real-world applications
 - 📞  contact me - sankethh66@gmail.com
 
@@ -49,6 +49,6 @@
 
 ## 🚀 Career Goals
 
-- 🔥 Master Python Full Stack Development  
-- 📈 Build projects in Data Science  
+- 🔥 Master Python, Machine Learning, Gen AI   
+- 📈 Build projects in Data Science, Gen AI 
 - 💡 Contribute to Open Source  
